@@ -1,9 +1,9 @@
 .banda-piezas {
-  column-gap: 8px;
+  column-gap: 16px;
 }
 
 .lista-pasos {
-  row-gap: 8px;
+  row-gap: 16px;
 }
 
 .pie-estacion {
