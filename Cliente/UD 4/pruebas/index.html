@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="elementoprueba"></p>
+
+    <script type="text/javascript">
+        let moviles = [
+            { 
+                Marca: "LG", 
+                encendido: function() {
+                    return "Mi movil marca " + this.Marca + " esta encendido";
+                }
+            },
+            { 
+                Marca: "Samsung", 
+                encendido: function() {
+                    return "Mi movil marca " + this.Marca + " esta encendido";
+                }
+            },
+            { 
+                Marca: "Xiaomi", 
+                encendido: function() {
+                    return "Mi movil marca " + this.Marca + " esta encendido";
+                }
+            }
+        ];
+
+        document.getElementById("elementoprueba").innerHTML = moviles
+            .map(movil => movil.encendido())
+            .join("<br>");
+    </script>
+</body>
+</html>

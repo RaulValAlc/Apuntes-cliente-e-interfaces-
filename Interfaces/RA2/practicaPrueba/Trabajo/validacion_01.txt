@@ -1,0 +1,21 @@
+Archivo: rotulos.css
+Perfil: CSS3
+Fecha: 2026-12-01 13:15:00
+{output=text, profile=css3, vextwarning=true, warning=2, medium=all, lang=en}
+W3C CSS Validator results for file:/C:/Users/Alumno/Desktop/Clase/Interfaces/RA2/practicaPrueba/Trabajo/rotulos.css
+
+
+Sorry! We found the following errors (1)
+
+
+URI : file:/C:/Users/Alumno/Desktop/Clase/Interfaces/RA2/practicaPrueba/Trabajo/rotulos.css
+
+Line : 3 .codigo-casilla
+       (Value Error : text-transform (nulltext.html#propdef-text-transform))
+       “capitals” is not a “text-transform” value : 
+
+
+
+Valid CSS information
+
+Resultado: Se han detectado errores de validación.

@@ -1,0 +1,5 @@
+/* En Tienda, estas dos decisiones se aplican a las líneas de alérgenos. */
+.carta {
+  --tinta-alergenos: #543018;
+  --letra-alergenos: "Arial", "Segoe UI";
+}

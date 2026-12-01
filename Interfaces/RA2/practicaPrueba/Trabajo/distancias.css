@@ -1,0 +1,11 @@
+.banda-piezas {
+  column-gap: 8px;
+}
+
+.lista-pasos {
+  row-gap: 8px;
+}
+
+.pie-estacion {
+  column-gap: 6px;
+}

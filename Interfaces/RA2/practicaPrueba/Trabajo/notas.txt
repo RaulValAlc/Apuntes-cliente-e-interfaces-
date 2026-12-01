@@ -1,0 +1,60 @@
+RECOGIDAS · Mis pruebas
+Busca aquí el número de paso de la ficha y rellena su bloque cuando llegues a él.
+
+Ejercicio 01 · Hora del pedido urgente
+
+01a · Estilo inicial de las dos horas
+Archivo:
+Selector:
+Declaración:
+
+01c · Estilo después de recargar
+font-weight de 13:10 (pedido 184):
+font-weight de 13:20 (pedido 185):
+¿Cómo seguirá funcionando mi regla si el pedido urgente cambia?
+
+Ejercicio 02 · Códigos de casilla
+
+02a · Antes de editar
+Pedido y código elegido:
+Mayúsculas o minúsculas:
+letter-spacing:
+color:
+
+02b · Informe inicial de «Validar CSS (W3C)»
+Nombre del informe:
+Línea, propiedad y explicación de cada error. Si falta Java, anoto aquí el aviso:
+
+02c · Último informe de «Validar CSS (W3C)»
+Nombre del último informe:
+Resultado, según el W3C:
+
+02d · Tras recargar Chrome, con el mismo código
+Mayúsculas o minúsculas:
+letter-spacing:
+color:
+¿Se mantiene el color? ¿Qué cambió en la separación?
+
+Ejercicio 03 · Estación de empaquetado
+
+03a · Tres huecos de partida
+Bolsa kraft y Etiqueta de lote:
+Entre los dos pasos:
+Puesto B y Turno de mediodía:
+
+03b · Predicción
+Variable que voy a cambiar:
+Dos huecos que espero que cambien juntos:
+Hueco que espero que siga igual:
+
+03c · Cambio y tarea «Compilar Sass»
+Medida elegida:
+Resultado que indica compilacion.txt:
+Dos reglas que cambiaron en distancias.css y su nuevo valor:
+
+03d · Tres huecos tras compilar con «CORRECTO» y recargar Chrome
+Bolsa kraft y Etiqueta de lote:
+Entre los dos pasos:
+Puesto B y Turno de mediodía:
+¿Coinciden las medidas con mi predicción?
+¿Qué diferencia veo desde mi sitio y por qué elegí esta medida?
